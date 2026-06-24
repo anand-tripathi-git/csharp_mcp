@@ -6,7 +6,7 @@ using Mcp.WithResources.Tools;
 namespace Mcp.WithResources.Resources;
 
 /// <summary>
-/// MCP Resources exposed by the Binance server.
+/// MCP Resources exposed by the Example server.
 /// </summary>
 [McpServerResourceType]
 public static class BinanceResources

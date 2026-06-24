@@ -4,7 +4,7 @@ using System.ComponentModel;
 namespace Mcp.Basic.Tools;
 
 /// <summary>
-/// Binance crypto price tools exposed via MCP.
+/// Example crypto price tools exposed via MCP.
 /// </summary>
 [McpServerToolType]
 public static class Tools
@@ -12,7 +12,7 @@ public static class Tools
     private static readonly HttpClient Http = new();
 
     /// <summary>
-    /// Converts common crypto names/aliases to their Binance trading symbol.
+    /// Converts common crypto names/aliases to their Example trading symbol.
     /// Mirrors Python's get_symbol_from_name() helper.
     /// </summary>
     private static string GetSymbolFromName(string name)

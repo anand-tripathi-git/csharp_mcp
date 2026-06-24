@@ -16,7 +16,7 @@ public static class Tools
         AppContext.BaseDirectory, "activity.log");
 
     /// <summary>
-    /// Converts common crypto names/aliases to their Binance trading symbol.
+    /// Converts common crypto names/aliases to their Example trading symbol.
     /// </summary>
     internal static string GetSymbolFromName(string name) =>
         name.ToLowerInvariant() switch

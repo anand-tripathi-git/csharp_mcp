@@ -3,7 +3,7 @@ using ModelContextProtocol.Server;
 
 // ─────────────────────────────────────────────────────────────────────────────
 // HTTP / SSE MCP server — mirrors:
-//   FastMCP("Binance MCP", port=8000, host="0.0.0.0")
+//   FastMCP("Example MCP", port=8000, host="0.0.0.0")
 //   mcp.run(transport="streamable-http")
 // ─────────────────────────────────────────────────────────────────────────────
 
