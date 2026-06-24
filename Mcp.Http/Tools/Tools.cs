@@ -4,7 +4,7 @@ using ModelContextProtocol.Server;
 namespace Mcp.Http.Tools;
 
 /// <summary>
-/// Binance crypto price tool exposed via HTTP MCP server.
+/// Example crypto price tool exposed via HTTP MCP server.
 /// </summary>
 [McpServerToolType]
 public static class Tools
@@ -12,7 +12,7 @@ public static class Tools
     private static readonly HttpClient Http = new();
 
     /// <summary>
-    /// Converts common crypto names/aliases to their Binance trading symbol.
+    /// Converts common crypto names/aliases to their Example trading symbol.
     /// </summary>
     private static string GetSymbolFromName(string name) =>
         name.ToLowerInvariant() switch

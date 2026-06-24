@@ -1,7 +1,7 @@
 using Mcp.TestClient;
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Binance MCP — C# Test Client
+// Example MCP — C# Test Client
 //
 // Usage:
 //   dotnet run                          → tests Mcp.WithPrompts (most features)

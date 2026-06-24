@@ -4,7 +4,7 @@ using ModelContextProtocol.Server;
 namespace Mcp.WithResources.Tools;
 
 /// <summary>
-/// Binance crypto price tools with activity logging.
+/// Example crypto price tools with activity logging.
 /// </summary>
 [McpServerToolType]
 public static class Tools
@@ -16,7 +16,7 @@ public static class Tools
         AppContext.BaseDirectory, "activity.log");
 
     /// <summary>
-    /// Converts common crypto names/aliases to their Binance trading symbol.
+    /// Converts common crypto names/aliases to their Example trading symbol.
     /// </summary>
     internal static string GetSymbolFromName(string name) =>
         name.ToLowerInvariant() switch
