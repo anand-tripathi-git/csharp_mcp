@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Mcp.Http</AssemblyName>
+    <RootNamespace>Mcp.Http</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      ModelContextProtocol.AspNetCore provides MapMcp() and the HTTP/SSE transport.
+      It mirrors FastMCP(host="0.0.0.0", port=8000) + mcp.run(transport="streamable-http")
+      from the Python ref-simple-mcp-in-docker implementation.
+    -->
+    <PackageReference Include="ModelContextProtocol.AspNetCore" Version="1.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="9.0.0" />
+  </ItemGroup>
+
+</Project>

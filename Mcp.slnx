@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Mcp.Basic/Mcp.Basic.csproj" />
+  <Project Path="Mcp.Http/Mcp.Http.csproj" />
+  <Project Path="Mcp.TestClient/Mcp.TestClient.csproj" />
+  <Project Path="Mcp.WithPrompts/Mcp.WithPrompts.csproj" />
+  <Project Path="Mcp.WithResources/Mcp.WithResources.csproj" />
+</Solution>
